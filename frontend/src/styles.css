@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 45%, #1d4ed8 100%);
+}
